@@ -1,8 +1,6 @@
-# GL02_projet_OGMen Wiki
-
-Welcome to the **GL02_projet_OGMen** wiki! This page serves as the central documentation hub for understanding, using, and maintaining the project. Below are the main sections that will guide both users and developers.
-
 # User Starting Guide
+
+This page serves as the central documentation hub for understanding, using, and maintaining the project. Below are the main sections that will guide both users and developers.
 
 ## Table of Contents
 - [Introduction](#introduction)
