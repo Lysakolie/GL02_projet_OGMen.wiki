@@ -65,17 +65,8 @@ node everywhereCli.js
 
 ### Project Structure
 - **`src/`**: Contains the main application code.
-  - **`cli/`**: Handles CLI-related functionality.
-    - `index.js`: Entry point for CLI commands.
-    - `chart.html`, `exam-chart.html`, `exam-theme-chart.html`: HTML files for visualizing exam and question data.
-  - **`utils/`**: Contains utility functions.
-    - `fileManager.js`: Manages file operations such as reading and writing.
-    - `parser.js`: Parses input data from GIFT files.
-    - `question.js`: Handles question-related logic and operations.
-    - `vCardParser.js`: Parses and manages vCard contact files.
-  - **`examen/`**: Stores generated exam files in GIFT format.
-    - `exam_1.gift`, `exam_1733153614187.gift`: Example exam files.
-  - **`data/`**: Stores input files, such as GIFT files, for importing questions.
+- **`data/`**: Stores input files such as GIFT questions.
+- **`output/`**: Stores generated outputs such as exams and charts.
 
 ### Key Files
 - `everywhereCli.js`: Main entry point of the CLI application.
@@ -110,20 +101,31 @@ node everywhereCli.js
 ---
 
 ## Test Plan
+The **Test Plan** serves as a structured framework to document and verify the test cases for the software. It outlines the scenarios, objectives, and expected results to ensure that the implementation adheres to the defined Software Requirement Specifications (SRS). By executing these tests, we aim to identify potential issues and improve the overall quality of the software.
 
+### Objectives
+The primary objective of the test plan is to:
+1. Verify that the implementation meets the defined requirements.
+2. Identify discrepancies and suggest improvements for future development.
+3. Ensure a high standard of software quality through systematic testing.
+
+### Technical Environment
+The tests are conducted in a technical environment capable of running Node.js version 18 or higher. This includes any desktop operating systems such as Windows, Linux, or macOS.
+
+### How to Access the Test Plan
+The full test plan, including detailed scenarios, test cases, and results, is available as a shared document. You can access it via the following link:
+[Complete Test Plan Document](https://1drv.ms/w/c/a76d655a7365bbf8/EdweaEHzgMZEo9kE3GjzxmYBrerO7NDwxP3NgwS3015MPQ?e=Kjgyaf)
 
 ---
 
 ## Contributors
-- **Lakhdar Berache** - [[GitHub](https://github.com/aminssutt)](https://github.com/aminssutt)
-- **Maxime Monterin** - [[GitHub](https://github.com/maximeMonterin)](https://github.com/maximeMonterin)
-- **Mathieu Halliez** - [[GitHub](https://github.com/mathieuHalliez)](https://github.com/mathieuHalliez)
-- **Robinson Rocher** - [[GitHub](https://github.com/robinsonrcr)](https://github.com/robinsonrcr)
-
----
-
-## License
-
+- **Lakhdar Berache** - [GitHub](https://github.com/aminssutt)
+- **Maxime Monterin** - [GitHub](https://github.com/maximeMonterin)
+- **Mathieu Halliez** - [GitHub](https://github.com/mathieuHalliez)
+- **Robinson Rocher** - [GitHub](https://github.com/robinsonrcr)
+- **VIALA Morgane** - [GitHub](https://github.com/VIALAMorgane)
+- **Gabriel S. Guerra** - [GitHub](https://github.com/gabriel-guerra)
+- **LI Zhenpeng** - [GitHub](https://github.com/LZPxka)
 
 ---
 
