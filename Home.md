@@ -13,7 +13,7 @@ This wiki is divided into two main sections:
 
 - [Project Repository](https://github.com/VIALAMorgane/GL02_projet_OGMen)
 - [Issue Tracker](https://github.com/VIALAMorgane/GL02_projet_OGMen/issues)
-- [License Information](./LICENSE)
+- [License Information](https://github.com/VIALAMorgane/GL02_projet_OGMen/blob/main/LICENSE)
 
 ---
 
